@@ -1,0 +1,219 @@
+{
+  "longitude": 74.27137379999999,
+  "input_id": "d3695c9f-ffe0-435f-a873-a1061fb7f38e",
+  "link": "https://www.google.com/maps/place/MS+Sultan+law+Company/data=!4m7!3m6!1s0x3919037878d317c9:0x326d62eb346f6fb1!8m2!3d31.4716167!4d74.2713738!16s%2Fg%2F11zxy4_r9f!19sChIJyRfTeHgDGTkRsW9vNOtibTI?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "3633669236694413233",
+  "title": "MS Sultan law Company",
+  "categories": [
+    "Civil law attorney",
+    "Corporate office",
+    "Criminal justice attorney",
+    "Family law attorney",
+    "Law firm",
+    "Legal services"
+  ],
+  "category": "Civil law attorney",
+  "address": "house no 643, MS Sultan law Company, Block G4 Block G 4 Phase 2 Johar Town, Lahore, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "10 AM–11 PM"
+    ],
+    "Monday": [
+      "9 AM–11:30 PM"
+    ],
+    "Saturday": [
+      "Open 24 hours"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–11 PM"
+    ],
+    "Tuesday": [
+      "9 AM–11 PM"
+    ],
+    "Wednesday": [
+      "9 AM–11 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 331 4692315",
+  "plus_code": "F7CC+JG Lahore, Pakistan",
+  "review_count": 31,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 30
+  },
+  "latitude": 31.4716167,
+  "longtitude": 74.27137379999999,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcWPimnPN3KSmtdpUmfptgadDskv4CGZLTEdOKoDN4TMmn3OgqXKqfMYzd34MVw3X0GNfpghAgenkWNhYpcUG2AACEd-ZMu42JrFUm4qpt8sl0xGPIwFd7tEpUCVWV2m_gSXK3h2xcm3Fc=w425-h240-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x3919037878d317c9:0x326d62eb346f6fb1",
+  "street_view_url": "",
+  "place_id": "ChIJyRfTeHgDGTkRsW9vNOtibTI",
+  "images": [],
+  "reservations": null,
+  "order_online": [
+    {
+      "link": "https://www.linkedin.com/in/sheraz-sultan-8894941a6/",
+      "source": "linkedin.com"
+    },
+    {
+      "link": "https://ekatchery.com/book-appointment.php?lid=1380&type=Office",
+      "source": "ekatchery.com"
+    }
+  ],
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "107301727224734265133",
+    "name": "MS Sultan law Company (Owner)",
+    "link": "https://www.google.com/maps/contrib/107301727224734265133"
+  },
+  "complete_address": {
+    "borough": "Block G4 Block G 4 Phase 2 Johar Town",
+    "street": "house no 643",
+    "city": "Lahore",
+    "postal_code": "",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Sidra Munir",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXOR0AooLRBFp2D1YS4G6d6WQze8ochPrE_7WFhzm564F2CAiIQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I have consulted several lawyers, but my experience with him has been exceptional. From obtaining urgent stay orders to handling difficult bail matters, he has always demonstrated strong legal knowledge and commitment. He is approachable, responsive and dependable in difficult situations. I would definitely recommend his legal services.",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psblQyRTVaWEpCZURWWWNHY3RjV1JmTjNsWFUxRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/112091688659462692947/reviews?hl=en-US",
+      "posted_at_unix_micros": 1793207621308331,
+      "updated_at_unix_micros": 1793207621308331,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I have consulted several lawyers, but my experience with him has been exceptional. From obtaining urgent stay orders to handling difficult bail matters, he has always demonstrated strong legal knowledge and commitment. He is approachable, responsive and dependable in difficult situations. I would definitely recommend his legal services.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your trust and your recommendation. We’re glad we could be there when you needed us, and we’re always available for any future legal support.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1793298294000000,
+      "reply_updated_at_unix_micros": 1793298294000000,
+      "published_at": "2026-10-28T17:13:41.308331Z"
+    },
+    {
+      "Name": "Hamza Asif",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVYsmJs-CFIO860RJUGYFPuReCHWCj4O-gNG-hCi9g4LEWppR4y=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "What impressed me the most was his dedication and confidence in court. He handled my case professionally, explained every legal step and kept me informed throughout. He is not only knowledgeable but also genuinely concerned about his clients.",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2psaFpsY3pRbnB5Wm5OdVprRlRXWGRQTVY5VUxYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/112789047176911986101/reviews?hl=en-US",
+      "posted_at_unix_micros": 1793307243076300,
+      "updated_at_unix_micros": 1793307243076300,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "What impressed me the most was his dedication and confidence in court. He handled my case professionally, explained every legal step and kept me informed throughout. He is not only knowledgeable but also genuinely concerned about his clients.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your kind feedback. We are always dedicated to our Clients and do anything to bring them justice. ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1793308359000000,
+      "reply_updated_at_unix_micros": 1793308359000000,
+      "published_at": "2026-10-29T20:54:03.0763Z"
+    },
+    {
+      "Name": "Fatima",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocIqwRqxchMS-H0T1NJlwX6-DRFurzsAyDdCq6SETrwYK-eGjA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Excellent legal services with professional, cooperative, and responsive staff. As a client, I am satisfied with their guidance, commitment, and overall service. Highly recommended!",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT25KTGJXMUpZVVpoYVdneVYycFhXazVEV1UxS1FYYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/102608981662689957078/reviews?hl=en-US",
+      "posted_at_unix_micros": 1793149123230330,
+      "updated_at_unix_micros": 1793149123230330,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Excellent legal services with professional, cooperative, and responsive staff. As a client, I am satisfied with their guidance, commitment, and overall service. Highly recommended!",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your kind words and recommendation. We’re glad to have been of service and are always here when you need us.\n",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1793298370000000,
+      "reply_updated_at_unix_micros": 1793298370000000,
+      "published_at": "2026-10-28T00:58:43.23033Z"
+    },
+    {
+      "Name": "Arham",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLkvS5SYbs0-M09d537JCIrHtTP7RveKFap0a15_3ThsbIwfQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "I have worked with him on family property dispute case and he is not your typical lawyer. Many are driven mainly by money, but he stays on the ground, takes the time to understand the real situation, and fights for what is right. He stood by me and gave my case his full effort. He was honest, professional, and always available to answer my questions. If you are in the right and need someone who will genuinely fight for you, I highly recommend him.",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2pabGNFcDJjVFI2VFhONGVWWllNMEo1ZVZCd2VWRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/115437869449992485101/reviews?hl=en-US",
+      "posted_at_unix_micros": 1793431850797191,
+      "updated_at_unix_micros": 1793431850797191,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "I have worked with him on family property dispute case and he is not your typical lawyer. Many are driven mainly by money, but he stays on the ground, takes the time to understand the real situation, and fights for what is right. He stood by me and gave my case his full effort. He was honest, professional, and always available to answer my questions. If you are in the right and need someone who will genuinely fight for you, I highly recommend him.",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your generous review, we are grateful for your trust throughout your family property matter. ",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1793434647000000,
+      "reply_updated_at_unix_micros": 1793434647000000,
+      "published_at": "2026-10-31T07:30:50.797191Z"
+    },
+    {
+      "Name": "Ali Awan",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXgYqTJEMu0OEEg8X1V0s-p-sDBYhjo-6OHhxmGq1mjMhYEbet7=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "One of the most honest and trustworthy lawyers I have met in Lahore. No unnecessary dates, no extra fees. Straightforward advice and strong arguments in court. Highly satisfied with the result. 🤲🏻🤲🏻",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2sxUllYRlFTR1p1ZVRWTFZYbFlXa3BGVlc1alowRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/108484320147918546507/reviews?hl=en-US",
+      "posted_at_unix_micros": 1793117756656660,
+      "updated_at_unix_micros": 1793118270739253,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "One of the most honest and trustworthy lawyers I have met in Lahore. No unnecessary dates, no extra fees. Straightforward advice and strong arguments in court. Highly satisfied with the result. 🤲🏻🤲🏻",
+      "text_translated": "",
+      "reply_text_original": "Thank you for your trust and generous feedback. We’re glad you were satisfied, and we’re always here to help.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1793298547000000,
+      "reply_updated_at_unix_micros": 1793298547000000,
+      "published_at": "2026-10-27T16:15:56.65666Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
